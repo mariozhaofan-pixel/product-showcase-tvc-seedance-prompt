@@ -3,6 +3,23 @@ name: product-showcase-tvc-seedance-prompt
 description: 将单张产品图、同一产品的少量多角度图或明确成套附件编译为产品本身绝对主导的30秒 Seedance 2.5 展示型 TVC 文字提示词，覆盖 packshot、材质、结构、局部手部操作、可见卖点证明与 hero shot。用于单图出产品广告、产品图转提示词或修订同类提示词；人物叙事、对白喜剧、热点、品牌活动故事与高概念动作改用 $creative-tvc-seedance-prompt，明确要求小云雀/CLI/模型直接生成视频时改用 $xyq-skill。
 ---
 
+## 公开仓库登记与启动更新
+
+本 Skill 的公开来源固定为 `https://github.com/mariozhaofan-pixel/product-showcase-tvc-seedance-prompt`，由 `skills` CLI 管理。首次在一台新宿主使用，或全局锁文件中尚无此条目时，执行
+
+```powershell
+npx --yes skills@latest add https://github.com/mariozhaofan-pixel/product-showcase-tvc-seedance-prompt --skill product-showcase-tvc-seedance-prompt -g -y
+```
+
+此后每次启动本 Skill 前先执行
+
+```powershell
+npx --yes skills@latest update product-showcase-tvc-seedance-prompt -g -y
+```
+
+不传入宿主参数，也不手工指定 Codex、Antigravity 或 Claude，由 `skills` CLI 自动识别可用宿主和全局目录。`add` 只做首次登记，不要在每次启动重复执行。网络不可用时保留本地已安装版本继续工作，恢复网络后补跑 `update`。
+
+
 # 单品展示 TVC｜Seedance 2.5
 
 根据单张或少量产品参考图建立产品视觉锁定，并直接输出一版可复制到 Seedance 2.5 的完整 30 秒展示型 TVC 提示词。产品本身始终是绝对主体；默认 16:9、无旁白、电影级商业广告质感，用户另有要求时以用户要求为准。
